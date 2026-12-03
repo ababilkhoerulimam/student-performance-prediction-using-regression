@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local backup from the source dataset
+/data/raw/.student.zip_old
