@@ -224,3 +224,7 @@ __marimo__/
 
 # Local backup from the source dataset
 /data/raw/.student.zip_old
+
+# Local synthetic data experiment (kept untracked)
+/student_performance_synthetic.ipynb
+/data/synthetic/

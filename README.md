@@ -13,10 +13,8 @@
 | Path | Purpose |
 | --- | --- |
 | [student_performance.ipynb](student_performance.ipynb) | Exploratory analysis, Spearman and OLS, comparison of four regression models, feature ablation, and test evaluation |
-| [student_performance_synthetic.ipynb](student_performance_synthetic.ipynb) | Compares original training data with original training data augmented by an equal number of synthetic rows |
 | [data/raw](data/raw) | Original Mathematics and Portuguese CSVs and their accompanying dataset notes |
-| [data/synthetic](data/synthetic) | Regenerable synthetic training CSVs, one for each subject |
-| [requirements.txt](requirements.txt) | Python dependencies pinned to the versions used in the notebooks |
+| [requirements.txt](requirements.txt) | Python dependencies pinned to the versions used in the notebook |
 
 ## Run locally
 
@@ -27,20 +25,20 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Select the `.venv` kernel in your editor. Run each notebook from the repository root using **Run All**. The synthetic notebook regenerates the two CSVs in `data/synthetic/`.
+Select the `.venv` kernel in your editor. Run [student_performance.ipynb](student_performance.ipynb) from the repository root using **Run All**.
 
 ## Experiment
 
-The notebooks use the [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance). Mathematics (395 rows) and Portuguese (649 rows) are modeled separately. The target is the final grade `G3`, and the five predictors are `studytime`, `absences`, `failures`, `schoolsup`, and `famsup`.
+The notebook uses the [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance). Mathematics (395 rows) and Portuguese (649 rows) are modeled separately. The target is the final grade `G3`, and the five predictors are `studytime`, `absences`, `failures`, `schoolsup`, and `famsup`.
 
-The main experiment compares Linear Regression, Random Forest, XGBoost, and SVR. It uses an 80/20 split with seed `2026` and selects hyperparameters with five-fold cross-validation on the training data. The augmentation experiment uses the same parameters and original test rows.
+The experiment compares Linear Regression, Random Forest, XGBoost, and SVR. It uses an 80/20 split with seed `2026` and selects hyperparameters with five-fold cross-validation on the training data.
 
 | Subject | Lowest test RMSE | Model |
 | --- | ---: | --- |
 | Mathematics | 3.900 | XGBoost |
 | Portuguese | 2.802 | Random Forest |
 
-The paired tests found insufficient evidence of model differences after Holm correction. In the exploratory augmentation experiment, RMSE fell in three of eight model–subject comparisons. Training on original data produced the lowest observed RMSE in each subject.
+The paired tests found insufficient evidence of model differences after Holm correction.
 
 ## Tech stack
 
