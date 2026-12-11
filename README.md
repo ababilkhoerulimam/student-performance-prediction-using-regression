@@ -31,11 +31,11 @@ Select the `.venv` kernel in your editor. Run [student_performance.ipynb](studen
 
 The notebook uses the [UCI Student Performance dataset](https://archive.ics.uci.edu/dataset/320/student+performance). Mathematics (395 rows) and Portuguese (649 rows) are modeled separately. The target is the final grade `G3`, and the five predictors are `studytime`, `absences`, `failures`, `schoolsup`, and `famsup`.
 
-The experiment compares Linear Regression, Random Forest, XGBoost, and SVR. It uses an 80/20 split with seed `2026` and selects hyperparameters with five-fold cross-validation on the training data.
+The experiment compares Linear Regression, Random Forest, Extra Trees, and Ridge. It uses an 80/20 split with seed `2026` and selects hyperparameters with five-fold cross-validation on the training data.
 
 | Subject | Lowest test RMSE | Model |
 | --- | ---: | --- |
-| Mathematics | 3.900 | XGBoost |
+| Mathematics | 3.915 | Random Forest |
 | Portuguese | 2.802 | Random Forest |
 
 The paired tests found insufficient evidence of model differences after Holm correction.
@@ -45,7 +45,7 @@ The paired tests found insufficient evidence of model differences after Holm cor
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-NumPy, pandas, SciPy, statsmodels, XGBoost, and Matplotlib support the analysis.
+NumPy, pandas, SciPy, statsmodels, and Matplotlib support the analysis.
 
 ## License
 
