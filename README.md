@@ -35,8 +35,8 @@ The experiment compares Linear Regression, Random Forest, Extra Trees, and Ridge
 
 | Subject | Lowest test RMSE | Model |
 | --- | ---: | --- |
-| Mathematics | 3.915 | Random Forest |
-| Portuguese | 2.802 | Random Forest |
+| Mathematics | 4.139 | Random Forest |
+| Portuguese | 2.795 | Random Forest |
 
 The paired tests found insufficient evidence of model differences after Holm correction.
 
