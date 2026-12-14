@@ -12,8 +12,9 @@
 
 | Path | Purpose |
 | --- | --- |
-| [student_performance.ipynb](student_performance.ipynb) | Exploratory analysis, Spearman and OLS, comparison of four regression models, feature ablation, and test evaluation |
+| [student_performance.ipynb](student_performance.ipynb) | Experiment flow, exploratory analysis, comparison of four regression models, feature ablation, and synthetic data augmentation |
 | [data/raw](data/raw) | Original Mathematics and Portuguese CSVs and their accompanying dataset notes |
+| [data/synthetic](data/synthetic) | Synthetic training rows generated from the original training splits |
 | [requirements.txt](requirements.txt) | Python dependencies pinned to the versions used in the notebook |
 
 ## Run locally
